@@ -1,0 +1,6 @@
+[
+  {
+    "caption": "Per-File Settings: Show Overrides",
+    "command": "pfs_show_overrides"
+  }
+]
